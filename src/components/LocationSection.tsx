@@ -14,12 +14,16 @@ export default function LocationSection() {
   return (
     <section
       id="lokasi"
-      className="relative overflow-hidden bg-[#1E1712] py-20 text-[#FAF6F0] sm:py-28"
+      className="relative overflow-hidden bg-[#0A0908] py-20 text-[#FAF6F0] sm:py-28"
     >
-      {/* Ambient warm glow */}
+      {/* Ambient botanical & gold glow matching IG theme */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -right-28 top-10 h-96 w-96 rounded-full bg-[#2F4A36]/35 blur-[130px]"
+        className="pointer-events-none absolute -right-28 top-10 h-96 w-96 rounded-full bg-[#265938]/30 blur-[130px]"
+      />
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute -left-24 bottom-0 h-80 w-80 rounded-full bg-[#D4AF37]/12 blur-[120px]"
       />
 
       <div className="relative z-10 mx-auto max-w-6xl px-5 sm:px-8">
@@ -42,13 +46,14 @@ export default function LocationSection() {
               </h2>
               <p className="mt-4 text-sm leading-relaxed text-[#FAF6F0]/75 sm:text-base">
                 Ingin menanyakan ketersediaan ruang meeting, request menu
-                prasmanan, atau langsung berkunjung bersama keluarga? Hubungi tim
-                kami secara langsung via WhatsApp atau kunjungi lokasi kami.
+                prasmanan, atau langsung berkunjung bersama keluarga? Hubungi
+                admin D&apos;Piros secara langsung via WhatsApp atau kunjungi
+                lokasi kami.
               </p>
 
               {/* Details Stack */}
               <div className="mt-8 space-y-4">
-                <div className="flex items-start gap-4 rounded-2xl border border-white/10 bg-white/5 p-4">
+                <div className="flex items-start gap-4 rounded-2xl border border-white/10 bg-white/[0.04] p-4">
                   <MapPin className="mt-0.5 h-5 w-5 shrink-0 text-[#DFB860]" />
                   <div>
                     <h3 className="font-sans text-sm font-semibold text-[#FAF6F0]">
@@ -60,13 +65,13 @@ export default function LocationSection() {
                   </div>
                 </div>
 
-                <div className="flex items-start gap-4 rounded-2xl border border-white/10 bg-white/5 p-4">
+                <div className="flex items-start gap-4 rounded-2xl border border-white/10 bg-white/[0.04] p-4">
                   <Clock className="mt-0.5 h-5 w-5 shrink-0 text-[#DFB860]" />
                   <div className="w-full">
                     <h3 className="font-sans text-sm font-semibold text-[#FAF6F0]">
                       Jam Operasional
                     </h3>
-                    <div className="mt-2 space-y-1 text-sm">
+                    <div className="mt-2 space-y-1.5 text-sm">
                       {VENUE_INFO.hours.map((item) => (
                         <div
                           key={item.days}
@@ -79,23 +84,26 @@ export default function LocationSection() {
                         </div>
                       ))}
                     </div>
-                    <p className="mt-2 text-xs text-[#FAF6F0]/55">
+                    <p className="mt-2.5 text-xs text-[#FAF6F0]/55">
                       *{VENUE_INFO.hoursNote}
                     </p>
                   </div>
                 </div>
 
-                <div className="flex items-start gap-4 rounded-2xl border border-white/10 bg-white/5 p-4">
+                <div className="flex items-start gap-4 rounded-2xl border border-white/10 bg-white/[0.04] p-4">
                   <Phone className="mt-0.5 h-5 w-5 shrink-0 text-[#DFB860]" />
-                  <div>
+                  <div className="space-y-1">
                     <h3 className="font-sans text-sm font-semibold text-[#FAF6F0]">
-                      Kontak Informasi &amp; Reservasi
+                      Kontak Admin &amp; Reservasi
                     </h3>
-                    <p className="mt-1 text-sm text-[#FAF6F0]/80 tabular-nums">
-                      Utama: {VENUE_INFO.whatsappPrimary}
+                    <p className="text-sm text-[#FAF6F0]/80 tabular-nums">
+                      Admin 1: {VENUE_INFO.whatsappPrimary}
                     </p>
                     <p className="text-sm text-[#FAF6F0]/80 tabular-nums">
-                      Prasmanan &amp; Acara: {VENUE_INFO.whatsappEvent}
+                      Admin 2: {VENUE_INFO.whatsappSecondary}
+                    </p>
+                    <p className="text-sm text-[#FAF6F0]/80 tabular-nums">
+                      Acara &amp; Buffet: {VENUE_INFO.whatsappEvent}
                     </p>
                   </div>
                 </div>
@@ -109,7 +117,7 @@ export default function LocationSection() {
                   href={VENUE_INFO.whatsappPrimaryHref}
                   target="_blank"
                   rel="noreferrer"
-                  className="inline-flex items-center gap-2.5 rounded-full bg-[#DFB860] px-6 py-3.5 text-sm font-semibold text-[#1E1712] transition-colors hover:bg-[#ecd084]"
+                  className="inline-flex items-center gap-2.5 rounded-full bg-[#DFB860] px-6 py-3.5 text-sm font-semibold text-[#0A0908] transition-colors hover:bg-[#ecd084]"
                 >
                   <MessageCircle className="h-4 w-4" />
                   Tanya via WhatsApp
@@ -120,7 +128,7 @@ export default function LocationSection() {
                 href={VENUE_INFO.instagramUrl}
                 target="_blank"
                 rel="noreferrer"
-                className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/5 px-5 py-3.5 text-sm font-medium text-[#FAF6F0] transition-colors hover:border-[#DFB860]/60 hover:text-[#DFB860]"
+                className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/[0.04] px-5 py-3.5 text-sm font-medium text-[#FAF6F0] transition-colors hover:border-[#DFB860]/60 hover:text-[#DFB860]"
               >
                 <Instagram className="h-4 w-4" />
                 {VENUE_INFO.instagramHandle}
@@ -134,7 +142,7 @@ export default function LocationSection() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.2 }}
             transition={{ duration: 0.65, delay: 0.1 }}
-            className="flex flex-col overflow-hidden rounded-3xl border border-white/15 bg-[#2C2119] shadow-2xl lg:col-span-6"
+            className="relative z-0 isolate flex flex-col overflow-hidden rounded-3xl border border-white/15 bg-[#141210] shadow-2xl lg:col-span-6"
           >
             <div className="relative min-h-[340px] flex-1">
               <iframe
@@ -145,7 +153,7 @@ export default function LocationSection() {
                 className="h-full min-h-[340px] w-full border-0 grayscale-[20%] contrast-[1.03]"
               />
             </div>
-            <div className="flex flex-wrap items-center justify-between gap-3 border-t border-white/10 bg-[#1E1712]/90 px-5 py-4">
+            <div className="flex flex-wrap items-center justify-between gap-3 border-t border-white/10 bg-[#0A0908]/95 px-5 py-4">
               <p className="text-xs text-[#FAF6F0]/75">
                 Kawasan GOR Satria • Purwokerto Timur, Banyumas
               </p>

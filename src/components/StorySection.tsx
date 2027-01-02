@@ -7,7 +7,7 @@ const HIGHLIGHTS = [
   {
     icon: Baby,
     title: "Kids-Friendly & Nyaman",
-    text: "8 seri Food Menu Kiddos lengkap dengan es teh gratis dan pilihan es susu coklat yang ramah di lidah anak.",
+    text: "8 seri Food Menu Kiddos lengkap dengan es teh gratis dan pilihan es susu coklat yang ramah di lidah anak — plus kolam koi yang bikin si kecil betah.",
   },
   {
     icon: HeartHandshake,
@@ -17,7 +17,7 @@ const HIGHLIGHTS = [
   {
     icon: Building2,
     title: "Siap Meeting & Acara Instansi",
-    text: "Ruang luas bernuansa hangat yang telah dipercaya kampus & perusahaan untuk MoU, seminar, dan jamuan buffet.",
+    text: "Ruang luas bernuansa kayu & marmer hitam yang telah dipercaya kampus & instansi Purwokerto untuk MoU, seminar, hingga jamuan buffet.",
   },
 ];
 
@@ -36,7 +36,7 @@ export default function StorySection() {
     >
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
         <div className="grid items-center gap-12 lg:grid-cols-12 lg:gap-14">
-          {/* Left Interactive Visual */}
+          {/* Left Interactive Organic IG Visual */}
           <motion.div
             initial={{ opacity: 0, x: -24 }}
             whileInView={{ opacity: 1, x: 0 }}
@@ -44,34 +44,35 @@ export default function StorySection() {
             transition={{ duration: 0.7, ease: "easeOut" }}
             className="lg:col-span-5"
           >
-            <div className="relative mx-auto max-w-md lg:max-w-none">
+            <div className="relative mx-auto max-w-sm lg:max-w-none">
               <TiltedCard
-                imageSrc="/images/dish-sharefood.jpg"
-                altText="Hidangan kebersamaan D'Piros Cafe & Resto Purwokerto"
-                captionText="Sajian Hangat D'Piros Purwokerto"
-                containerHeight="430px"
+                imageSrc="/images/ig/slat-signage.jpg"
+                altText="Signage 3D D'piros di dinding kayu tropis Purwokerto"
+                captionText="Asli dari @d.piroscaferesto"
+                containerHeight="460px"
                 containerWidth="100%"
-                imageHeight="430px"
+                imageHeight="460px"
                 imageWidth="100%"
                 rotateAmplitude={9}
                 scaleOnHover={1.03}
                 radius={28}
-                glare={0.35}
+                glare={0.32}
                 glareColor="#DFB860"
                 shadow={0.45}
                 showTooltip={true}
                 displayOverlayContent={true}
                 overlayContent={
                   <div className="flex h-full flex-col justify-between p-6">
-                    <span className="w-fit rounded-full border border-[#FAF6F0]/25 bg-[#1E1712]/70 px-3.5 py-1 text-[11px] font-semibold uppercase tracking-[0.2em] text-[#DFB860] backdrop-blur-md">
+                    <span className="w-fit rounded-full border border-[#DFB860]/35 bg-[#0A0908]/75 px-3.5 py-1 text-[11px] font-semibold uppercase tracking-[0.2em] text-[#DFB860] backdrop-blur-md">
                       GOR Satria • Purwokerto
                     </span>
-                    <div className="rounded-2xl border border-white/15 bg-[#1E1712]/75 p-4 text-[#FAF6F0] backdrop-blur-md">
+                    <div className="rounded-2xl border border-white/15 bg-[#0A0908]/80 p-4 text-[#FAF6F0] backdrop-blur-md">
                       <p className="font-display text-xl font-semibold text-[#DFB860]">
-                        Nusantara, Asian &amp; Western Fusion
+                        Makan Murah di Tempat Mewah
                       </p>
                       <p className="mt-1 text-xs leading-relaxed text-[#FAF6F0]/80">
-                        Diracik hangat untuk dinikmati bersama keluarga, sahabat, maupun rekan kerja.
+                        Dinding kisi kayu hangat, kolom marmer hitam, kolam koi
+                        berair terjun, dan taman tropis asli di jantung Purwokerto.
                       </p>
                     </div>
                   </div>
@@ -88,26 +89,26 @@ export default function StorySection() {
             transition={{ duration: 0.7, ease: "easeOut" }}
             className="lg:col-span-7"
           >
-            <p className="text-xs font-semibold uppercase tracking-[0.28em] text-[#2F4A36]">
+            <p className="text-xs font-semibold uppercase tracking-[0.28em] text-[#265938]">
               Tentang D&apos;Piros Cafe &amp; Resto
             </p>
-            <h2 className="mt-3 font-display text-4xl font-semibold leading-[1.1] text-[#1E1712] sm:text-5xl">
+            <h2 className="mt-3 font-display text-4xl font-semibold leading-[1.1] text-[#141210] sm:text-5xl">
               Satu Tempat Hangat untuk{" "}
-              <span className="italic text-[#2F4A36]">Setiap Momen</span> di
+              <span className="italic text-[#265938]">Setiap Momen</span> di
               Purwokerto.
             </h2>
             <p className="mt-5 text-base leading-relaxed text-[#2C2119]/80">
               Terletak strategis di{" "}
-              <strong className="font-semibold text-[#1E1712]">
+              <strong className="font-semibold text-[#141210]">
                 Jl. Gelora Indah I (kawasan GOR Satria)
               </strong>
-              , D&apos;Piros memadukan interior kayu yang hangat, aksen hijau
-              menenangkan, dan tata ruang fleksibel. Baik untuk makan siang
-              bersama anak, merayakan kebersamaan 5–10 orang, maupun menyelenggarakan
-              pertemuan instansi — semua terasa lebih akrab.
+              , D&apos;Piros menghadirkan suasana paviliun kayu semi-outdoor
+              dengan kolam ikan koi, pencahayaan hangat, serta ruang pertemuan
+              yang rapi. Baik untuk makan siang bersama keluarga, arisan 5–10
+              orang, maupun acara instansi — semua terasa lebih akrab.
             </p>
 
-            <div className="mt-8 space-y-5">
+            <div className="mt-8 space-y-4">
               {HIGHLIGHTS.map((item, idx) => {
                 const Icon = item.icon;
                 return (
@@ -117,13 +118,13 @@ export default function StorySection() {
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true, amount: 0.3 }}
                     transition={{ duration: 0.45, delay: idx * 0.1 }}
-                    className="flex items-start gap-4 rounded-2xl border border-[#1E1712]/8 bg-[#F3ECE1]/65 p-4 transition-colors hover:border-[#2F4A36]/25"
+                    className="flex items-start gap-4 rounded-2xl border border-[#1E1712]/8 bg-[#F3ECE1]/65 p-4 transition-colors hover:border-[#265938]/30"
                   >
-                    <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#2F4A36] text-[#DFB860]">
+                    <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#0A0908] text-[#DFB860]">
                       <Icon className="h-5 w-5" />
                     </div>
                     <div>
-                      <h3 className="font-sans text-base font-semibold text-[#1E1712]">
+                      <h3 className="font-sans text-base font-semibold text-[#141210]">
                         {item.title}
                       </h3>
                       <p className="mt-1 text-sm leading-relaxed text-[#2C2119]/75">
@@ -135,18 +136,18 @@ export default function StorySection() {
               })}
             </div>
 
-            <div className="mt-6 flex items-center gap-2 text-xs font-medium text-[#2F4A36]">
+            <div className="mt-6 flex items-center gap-2 text-xs font-medium text-[#265938]">
               <CheckCircle2 className="h-4 w-4 shrink-0" />
               <span>
                 Website ini khusus sebagai panduan menu &amp; informasi tempat —
-                tanpa transaksi online.
+                tanpa sistem POS atau transaksi online.
               </span>
             </div>
           </motion.div>
         </div>
 
-        {/* Animated Venue Metrics Bar */}
-        <div className="mt-16 grid grid-cols-2 gap-4 rounded-3xl border border-[#1E1712]/10 bg-[#1E1712] p-6 text-[#FAF6F0] shadow-xl sm:p-8 lg:grid-cols-4">
+        {/* Animated Venue Metrics Bar (Obsidian & Gold matching IG Logo) */}
+        <div className="mt-16 grid grid-cols-2 gap-4 rounded-3xl border border-[#D4AF37]/20 bg-[#0A0908] p-6 text-[#FAF6F0] shadow-xl sm:p-8 lg:grid-cols-4">
           {STATS.map((stat, idx) => (
             <div
               key={stat.label}

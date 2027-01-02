@@ -5,20 +5,24 @@ export default function Footer() {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="border-t border-white/10 bg-[#15100C] py-12 text-[#FAF6F0]/80">
+    <footer className="border-t border-white/10 bg-[#060505] py-12 text-[#FAF6F0]/80">
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
         <div className="flex flex-col justify-between gap-8 md:flex-row md:items-center">
           <div>
-            <div className="flex items-center gap-3">
-              <span className="flex h-10 w-10 items-center justify-center rounded-full border border-[#DFB860]/40 bg-[#2F4A36] font-display text-2xl font-bold text-[#DFB860]">
-                D
-              </span>
+            <div className="flex items-center gap-3.5">
+              <div className="h-12 w-12 overflow-hidden rounded-full border border-[#D4AF37]/45 bg-black">
+                <img
+                  src={VENUE_INFO.logoCircle}
+                  alt="Logo resmi D'Piros Cafe & Resto"
+                  className="h-full w-full object-cover"
+                />
+              </div>
               <div>
                 <p className="font-display text-2xl font-semibold text-[#FAF6F0]">
                   D&apos;Piros Cafe &amp; Resto
                 </p>
-                <p className="text-xs tracking-[0.18em] uppercase text-[#DFB860]">
-                  Purwokerto • Jawa Tengah
+                <p className="text-xs uppercase tracking-[0.18em] text-[#DFB860]">
+                  Purwokerto • {VENUE_INFO.motto}
                 </p>
               </div>
             </div>
@@ -46,7 +50,7 @@ export default function Footer() {
               className="inline-flex items-center gap-2 rounded-full border border-white/12 px-4 py-2 text-xs font-medium text-[#FAF6F0]/85 transition-colors hover:border-[#DFB860]/50 hover:text-[#DFB860]"
             >
               <MessageCircle className="h-3.5 w-3.5" />
-              {VENUE_INFO.whatsappPrimary}
+              {VENUE_INFO.whatsappPrimaryShort}
             </a>
             <a
               href={VENUE_INFO.mapsQueryUrl}

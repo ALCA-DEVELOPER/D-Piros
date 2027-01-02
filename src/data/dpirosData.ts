@@ -65,17 +65,24 @@ export interface NasiBoxTier {
 
 export const VENUE_INFO = {
   name: "D'Piros Cafe & Resto",
-  shortName: "D'Piros",
+  shortName: "D'piros",
+  motto: "Makan Murah di Tempat Mewah",
   tagline: "Hangatnya Rasa, Indahnya Kebersamaan di Purwokerto",
   address:
     "Jl. Gelora Indah I, Mangunjaya, Arcawinangun, Kec. Purwokerto Timur, Kabupaten Banyumas, Jawa Tengah",
   shortAddress: "Jl. Gelora Indah I • Kawasan GOR Satria, Purwokerto",
   instagramHandle: "@d.piroscaferesto",
   instagramUrl: "https://www.instagram.com/d.piroscaferesto/",
-  whatsappPrimary: "0812-2446-6858",
+  logoCircle: "/images/ig/logo-dpiros.jpg",
+  logoWordmark: "/images/ig/logo-wordmark.png",
+  whatsappPrimary: "0812-2446-6858 (Fiqi)",
+  whatsappPrimaryShort: "0812-2446-6858",
   whatsappPrimaryHref:
     "https://wa.me/6281224466858?text=Halo%20D'Piros%20Cafe%20%26%20Resto%2C%20saya%20ingin%20bertanya%20mengenai%20menu%20dan%20ketersediaan%20tempat.",
-  whatsappEvent: "0838-3932-7045",
+  whatsappSecondary: "0822-2023-2663 (Cempaka)",
+  whatsappSecondaryHref:
+    "https://wa.me/6282220232663?text=Halo%20D'Piros%20Cafe%20%26%20Resto%2C%20saya%20ingin%20bertanya%20mengenai%20menu%20dan%20reservasi.",
+  whatsappEvent: "0838-3932-7045 (Prasmanan)",
   whatsappEventHref:
     "https://wa.me/6283839327045?text=Halo%20D'Piros%20Cafe%20%26%20Resto%2C%20saya%20ingin%20bertanya%20mengenai%20paket%20Prasmanan%20atau%20Nasi%20Box.",
   mapsQueryUrl:
@@ -83,12 +90,11 @@ export const VENUE_INFO = {
   mapsEmbedUrl:
     "https://maps.google.com/maps?q=Jl.%20Gelora%20Indah%20I%20Arcawinangun%20Purwokerto&t=&z=16&ie=UTF8&iwloc=&output=embed",
   hours: [
-    { days: "Senin – Kamis", time: "08.00 – 18.00 WIB" },
-    { days: "Jumat", time: "Tutup / Konfirmasi Acara Privat" },
-    { days: "Sabtu – Minggu", time: "08.00 – 18.00 WIB" },
+    { days: "Buka Setiap Hari (Bio IG)", time: "08.00 – 18.00 WIB" },
+    { days: "Jam Operasional Reguler / Acara", time: "11.00 – 21.00 WIB" },
   ],
   hoursNote:
-    "Jam operasional dapat menyesuaikan kebutuhan acara privat & reservasi rombongan.",
+    "Jam buka dapat menyesuaikan acara privat, bukber, atau reservasi rombongan — silakan konfirmasi via admin.",
 };
 
 export const MENU_CATEGORIES: {
@@ -108,7 +114,7 @@ export const MENU_CATEGORIES: {
     eyebrow: "Ramah Anak & Keluarga",
     description:
       "Pilihan porsi hangat dan favorit si kecil — mulai dari katsu don, nugget & sosis, sup bola ikan, burger, pasta, ramen, hingga pizza medium.",
-    image: "/images/dish-kiddos.jpg",
+    image: "/images/ig/organic-dish-plate.png",
     brochure: "/menus/menu-kiddos.jpg",
     accent: "#B85D3B",
   },
@@ -119,9 +125,9 @@ export const MENU_CATEGORIES: {
     eyebrow: "Makan Rombongan & Arisan",
     description:
       "Sajian lengkap di tengah meja untuk 5 atau 10 orang — lengkap dengan lauk utama Nusantara & Asian, sayuran, sup hangat, sambal, soup buah, dan minuman.",
-    image: "/images/dish-sharefood.jpg",
+    image: "/images/ig/interior-koi-bar.jpg",
     brochure: "/menus/menu-share-food.jpg",
-    accent: "#2F4A36",
+    accent: "#265938",
   },
   {
     id: "buffet",
@@ -130,9 +136,9 @@ export const MENU_CATEGORIES: {
     eyebrow: "Meeting, MoU & Jamuan Resmi",
     description:
       "Tiga tingkatan prasmanan yang dapat disesuaikan dengan kebutuhan acara Anda. Free LCD untuk pembelanjaan di atas Rp 2.000.000.",
-    image: "/images/dish-buffet.jpg",
+    image: "/images/ig/pavilion-koi.jpg",
     brochure: "/menus/menu-prasmanan-buffet.jpg",
-    accent: "#C89B3C",
+    accent: "#D4AF37",
   },
   {
     id: "box",
@@ -141,9 +147,9 @@ export const MENU_CATEGORIES: {
     eyebrow: "Konsumsi Seminar & Acara",
     description:
       "Konsumsi praktis berkualitas resto untuk rapat, seminar, dan acara instansi. Minimal pembelian 20 pax sudah termasuk fasilitas Free Ruangan.",
-    image: "/images/dish-nasibox.jpg",
+    image: "/images/ig/menu-box-promo.webp",
     brochure: "/menus/menu-paket-nasi-box.jpg",
-    accent: "#2C2119",
+    accent: "#1A1714",
   },
 ];
 
@@ -712,23 +718,23 @@ export const OCCASIONS = [
     eyebrow: "Kids-Friendly Dining",
     description:
       "Suasana bersih, nyaman, dengan 8 seri Food Menu Kiddos mulai dari Katsu Don, Ramen, Pasta, hingga Pizza Medium agar seluruh anggota keluarga betah.",
-    image: "/images/dish-kiddos.jpg",
+    image: "/images/ig/organic-dish-plate.png",
     menuTab: "kiddos" as MenuCategoryId,
   },
   {
     title: "Arisan & Makan Rombongan",
     eyebrow: "Share Food 5 & 10 Orang",
     description:
-      "Satu meja hangat tanpa bingung memilih — paket D'Piros 1 hingga 6 menyajikan lauk Nusantara & Asian, sup, sambal, dan soup buah segar.",
-    image: "/images/dish-sharefood.jpg",
+      "Satu meja hangat di samping kolam koi & paviliun semi-outdoor — paket D'Piros 1 hingga 6 menyajikan lauk Nusantara & Asian, sup, sambal, dan soup buah segar.",
+    image: "/images/ig/interior-koi-bar.jpg",
     menuTab: "share" as MenuCategoryId,
   },
   {
     title: "MoU, Seminar & Rapat Instansi",
     eyebrow: "VIP Room & Prasmanan Buffet",
     description:
-      "Dipercaya kampus dan instansi di Purwokerto. Dilengkapi meja panjang, chandelier hangat, opsi custom menu prasmanan, serta Free LCD (> 2 juta).",
-    image: "/images/dish-buffet.jpg",
+      "Dipercaya kampus dan instansi di Purwokerto. Dilengkapi kolom marmer elegan, pencahayaan hangat, opsi custom menu prasmanan, serta Free LCD (> 2 juta).",
+    image: "/images/ig/pavilion-koi.jpg",
     menuTab: "buffet" as MenuCategoryId,
   },
   {
@@ -736,7 +742,40 @@ export const OCCASIONS = [
     eyebrow: "Paket Nasi Box Hemat – Sultan",
     description:
       "Tiga tingkatan Nasi Box mulai 40K–60K dengan pilihan Nasi Daun Jeruk, 5 saus khas, buah potong, hingga olahan sapi pilihan.",
-    image: "/images/dish-nasibox.jpg",
+    image: "/images/ig/menu-box-promo.webp",
     menuTab: "box" as MenuCategoryId,
+  },
+];
+
+export const INSTAGRAM_GALLERY = [
+  {
+    src: "/images/ig/pavilion-koi.jpg",
+    caption: "Paviliun Semi-Outdoor & Kolam Koi",
+    href: "https://www.instagram.com/d.piroscaferesto/reel/DKRh1QwP3mS/",
+  },
+  {
+    src: "/images/ig/slat-signage.jpg",
+    caption: "Fasad Kisi Kayu Ikonik D'Piros",
+    href: "https://www.instagram.com/d.piroscaferesto/reel/DIyPwUTvm1t/",
+  },
+  {
+    src: "/images/ig/interior-koi-bar.jpg",
+    caption: "Area Bar & Meja Makan Hangat",
+    href: "https://www.instagram.com/d.piroscaferesto/reel/DHvxuU_vY9L/",
+  },
+  {
+    src: "/images/ig/organic-dish-plate.png",
+    caption: "Sajian Hangat Langsung dari Dapur",
+    href: "https://www.instagram.com/d.piroscaferesto/reel/DEO6cLIv_tC/",
+  },
+  {
+    src: "/images/ig/patio-garden.jpg",
+    caption: "Teras Taman Tropis GOR Satria",
+    href: "https://www.instagram.com/d.piroscaferesto/reel/DIGWxKGyubs/",
+  },
+  {
+    src: "/images/ig/slat-night.jpg",
+    caption: "Suasana Malam Backlit D'Piros",
+    href: "https://www.instagram.com/d.piroscaferesto/reel/DHSIHk5vbSA/",
   },
 ];
