@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { Baby, Building2, CheckCircle2, HeartHandshake } from "lucide-react";
+import { Baby, Building2, HeartHandshake } from "lucide-react";
 import CountUp from "@/components/CountUp";
 import TiltedCard from "@/components/TiltedCard";
 
@@ -134,14 +134,6 @@ export default function StorySection() {
                   </motion.div>
                 );
               })}
-            </div>
-
-            <div className="mt-6 flex items-center gap-2 text-xs font-medium text-[#265938]">
-              <CheckCircle2 className="h-4 w-4 shrink-0" />
-              <span>
-                Website ini khusus sebagai panduan menu &amp; informasi tempat —
-                tanpa sistem POS atau transaksi online.
-              </span>
             </div>
           </motion.div>
         </div>

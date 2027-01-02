@@ -1,12 +1,8 @@
 import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
-import { Instagram, Menu, MessageCircle, RotateCcw, X } from "lucide-react";
+import { Instagram, Menu, MessageCircle, X } from "lucide-react";
 import Magnet from "@/components/Magnet";
 import { VENUE_INFO } from "@/data/dpirosData";
-
-interface NavbarProps {
-  onReplayIntro?: () => void;
-}
 
 const NAV_LINKS = [
   { label: "Beranda", href: "#beranda" },
@@ -16,7 +12,7 @@ const NAV_LINKS = [
   { label: "Lokasi", href: "#lokasi" },
 ];
 
-export default function Navbar({ onReplayIntro }: NavbarProps) {
+export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
 
@@ -89,21 +85,6 @@ export default function Navbar({ onReplayIntro }: NavbarProps) {
 
           {/* Desktop Actions */}
           <div className="hidden items-center gap-2 lg:flex">
-            {onReplayIntro && (
-              <button
-                type="button"
-                onClick={onReplayIntro}
-                title="Putar ulang animasi loading logo"
-                aria-label="Putar ulang animasi loading logo"
-                className={`flex h-9 w-9 items-center justify-center rounded-full border transition-colors ${
-                  scrolled
-                    ? "border-[#1E1712]/12 text-[#2C2119]/75 hover:border-[#265938] hover:text-[#265938]"
-                    : "border-white/20 text-[#FAF6F0]/80 hover:border-[#DFB860] hover:text-[#DFB860]"
-                }`}
-              >
-                <RotateCcw className="h-3.5 w-3.5" />
-              </button>
-            )}
             <a
               href={VENUE_INFO.instagramUrl}
               target="_blank"
@@ -191,19 +172,6 @@ export default function Navbar({ onReplayIntro }: NavbarProps) {
                 <Instagram className="h-4 w-4" />
                 Instagram {VENUE_INFO.instagramHandle}
               </a>
-              {onReplayIntro && (
-                <button
-                  type="button"
-                  onClick={() => {
-                    setMobileOpen(false);
-                    onReplayIntro();
-                  }}
-                  className="flex items-center justify-center gap-2 rounded-2xl border border-[#1E1712]/12 px-4 py-2.5 text-xs font-semibold text-[#2C2119]"
-                >
-                  <RotateCcw className="h-3.5 w-3.5" />
-                  Putar Ulang Animasi Loading
-                </button>
-              )}
             </div>
           </motion.div>
         )}

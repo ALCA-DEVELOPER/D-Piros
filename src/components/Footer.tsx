@@ -27,9 +27,9 @@ export default function Footer() {
               </div>
             </div>
             <p className="mt-3 max-w-md text-xs leading-relaxed text-[#FAF6F0]/60">
-              Website ini adalah etalase informasi dan katalog menu resmi (view-only)
-              untuk membantu tamu melihat pilihan menu &amp; paket acara sebelum
-              berkunjung ke D&apos;Piros Cafe &amp; Resto.
+              Ruang makan bernuansa kayu hangat dan kolam koi di kawasan GOR
+              Satria Purwokerto — nyaman untuk keluarga, arisan rombongan,
+              hingga rapat &amp; acara instansi.
             </p>
           </div>
 

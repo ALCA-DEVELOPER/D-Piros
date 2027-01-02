@@ -99,8 +99,8 @@ export default function HeroSection() {
             <strong className="text-[#FAF6F0]">Kiddos</strong>, paket rombongan{" "}
             <strong className="text-[#FAF6F0]">Share Food 5 &amp; 10 Orang</strong>,{" "}
             <strong className="text-[#FAF6F0]">Prasmanan Buffet</strong>, hingga{" "}
-            <strong className="text-[#FAF6F0]">Paket Nasi Box</strong> — semua
-            asli dari D&apos;Piros.
+            <strong className="text-[#FAF6F0]">Paket Nasi Box</strong> — siap
+            menemani setiap momen kebersamaan Anda.
           </motion.p>
 
           {/* CTA Row */}
@@ -153,9 +153,9 @@ export default function HeroSection() {
             </div>
             <div>
               <p className="font-display text-2xl font-semibold text-[#DFB860]">
-                View-Only
+                4 Kategori
               </p>
-              <p className="text-[11px] text-[#FAF6F0]/60">Katalog Resmi</p>
+              <p className="text-[11px] text-[#FAF6F0]/60">Kiddos s/d Buffet</p>
             </div>
           </motion.div>
         </div>
@@ -181,7 +181,7 @@ export default function HeroSection() {
                 <div className="absolute bottom-4 left-4 right-4">
                   <span className="inline-flex items-center gap-1.5 rounded-full border border-[#D4AF37]/35 bg-[#0A0908]/75 px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.18em] text-[#DFB860] backdrop-blur-md">
                     <Sparkles className="h-3 w-3" />
-                    Foto Asli @d.piroscaferesto
+                    @d.piroscaferesto
                   </span>
                   <p className="mt-2 font-display text-xl font-semibold text-[#FAF6F0]">
                     Paviliun &amp; Kolam Koi

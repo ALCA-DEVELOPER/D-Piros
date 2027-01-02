@@ -14,27 +14,16 @@ import { useLenis } from "@/hooks/useLenis";
 export default function App() {
   useLenis();
   const [activeMenuTab, setActiveMenuTab] = useState<MenuCategoryId>("kiddos");
-  const [preloaderRunId, setPreloaderRunId] = useState(1);
   const [showPreloader, setShowPreloader] = useState(true);
 
   const handlePreloaderDone = useCallback(() => {
     setShowPreloader(false);
   }, []);
 
-  const handleReplayIntro = useCallback(() => {
-    setPreloaderRunId((n) => n + 1);
-    setShowPreloader(true);
-  }, []);
-
   return (
     <div className="min-h-screen bg-[#FAF6F0] text-[#141210]">
-      {showPreloader && (
-        <MicaPreloader
-          key={preloaderRunId}
-          onComplete={handlePreloaderDone}
-        />
-      )}
-      <Navbar onReplayIntro={handleReplayIntro} />
+      {showPreloader && <MicaPreloader onComplete={handlePreloaderDone} />}
+      <Navbar />
       <main>
         <HeroSection />
         <CulinaryMarquee />

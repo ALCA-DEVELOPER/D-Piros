@@ -135,8 +135,7 @@ export default function MenuSection({
             <p className="mt-4 text-sm leading-relaxed text-[#2C2119]/75 sm:text-base">
               Pilih kategori di bawah ini untuk melihat rincian lengkap menu anak,
               paket makan rombongan 5–10 orang, prasmanan buffet, dan paket nasi
-              box. Katalog ini khusus untuk eksplorasi &amp; referensi sebelum
-              berkunjung.
+              box.
             </p>
           </div>
 
